@@ -1,0 +1,18 @@
+ATTRIBUTION
+===========
+
+Samples
+  MuldjordKit
+  Author: Lars Muldjord (DrumGizmo project), www.muldjord.com, www.drumgizmo.org
+  Stereo FreePats build, version 2020-10-18, assembled by roberto@zenvoid.org
+  (freepats.zenvoid.org). See docs/README-MuldjordKit-FreePats.txt.
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+           https://creativecommons.org/licenses/by/4.0/
+  Licence text: licenses/CC-BY-4.0-MuldjordKit.txt
+
+Changes made for the D20 Battery Kit
+  The WAV files of the FreePats build were arranged into 19 per-cell folders
+  matching the Battery kit and the D20 MIDI note map (docs/CELL-MAP.txt). The
+  Battery kit file (kit/D20-Muldjord-Test.nbkt) was built for this layout.
+  The original authors do not endorse this kit. The samples are distributed as
+  the file MuldjordKit-D20-samples.zip on the Releases page.

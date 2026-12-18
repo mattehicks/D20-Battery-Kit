@@ -1,0 +1,27 @@
+MuldjordKit-D20  (Battery 4 cell layout for the D20 note map)
+Source: MuldjordKit FreePats build 2020-10-18, CC-BY 4.0, Lars Muldjord / DrumGizmo, assembled by roberto@zenvoid.org
+Samples: 24-bit 44.1 kHz stereo WAV. v01 = softest layer, highest number = hardest.
+
+Cell  Note  Name          Layers  Folder
+1     36    Kick          26      01_Kick_n36
+2     38    Snare         56      02_Snare_n38
+3     40    SnareRest     13      03_SnareRest_n40
+4     42    HiHatClosed   29      04_HiHatClosed_n42
+5     48    Tom1          11      05_Tom1_n48
+6     45    Tom2          13      06_Tom2_n45
+7     43    Tom3          15      07_Tom3_n43
+8     55    CrashL        9       08_CrashL_n55
+9     52    CrashR        12      09_CrashR_n52
+10    51    RideR         10      10_RideR_n51
+11    60    HiHatOpen     29      11_HiHatOpen_n60
+12    61    Kick2         25      12_Kick2_n61
+13    62    FloorTom      20      13_FloorTom_n62
+14    63    RideL         10      14_RideL_n63
+15    64    RideRBell     8       15_RideRBell_n64
+16    65    RideLBell     3       16_RideLBell_n65
+17    66    China         12      17_China_n66
+18    67    Snare2        56      18_Snare2_n67
+19    68    SnareRest2    13      19_SnareRest2_n68
+
+Note 69 (pad 20) is unassigned.
+Hi-hat pedal CC1 is ignored in Battery; closed hat is note 42, open hat is on note 60.
