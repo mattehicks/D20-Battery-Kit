@@ -13,7 +13,8 @@ What is in this repository
   ATTRIBUTION.txt                    who made the samples and what was changed
 
 The samples (about 380 MB, 24-bit / 44.1 kHz stereo WAV) are NOT stored in git.
-Download MuldjordKit-D20-samples.zip from the Releases page of this repository.
+Download the four files MuldjordKit-D20-samples-part1of4.zip ... part4of4.zip from the
+Releases page of this repository (about 300 MB in total).
 
 
 QUICK START
@@ -24,8 +25,8 @@ QUICK START
 
 2. Install Battery 4 (Native Instruments). The standalone application is enough.
 
-3. Download MuldjordKit-D20-samples.zip from Releases and extract it to a
-   folder with plenty of room, for example
+3. Download all four sample zips (part1of4 to part4of4) from Releases and extract
+   ALL of them into the same folder, so the 19 cell folders end up together, for example
        Documents\D20-Battery-Kit\MuldjordKit-D20\
    It contains 19 cell folders (01_Kick_n36 ... 19_SnareRest2_n68).
 
